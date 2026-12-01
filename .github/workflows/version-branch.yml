@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   version-branch:
-    uses: openwisp/openwisp-utils/.github/workflows/reusable-version-branch.yml@c2a620fb23a2fb00b2bcf6da1e80bba8c7899ec0
+    uses: openwisp/openwisp-utils/.github/workflows/reusable-version-branch.yml@a52151c84ec8c4b73e4417cb3989980111f74627
     with:
       module_name: openvpn_status.version
       client_id: ${{ vars.OPENWISP_BOT_CLIENT_ID }}
