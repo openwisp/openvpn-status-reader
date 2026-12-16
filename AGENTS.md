@@ -79,8 +79,11 @@ documentation next, and this file is supplemental.
 
 ## Testing and QA
 
-- Use targeted tests while iterating, then run the documented full test command
-  before considering the change complete.
+- For behavior changes, run the documented full test command at least once on
+  the current branch before opening a pull request. After it passes, focused
+  tests and QA are sufficient for subsequent changes, including during pull
+  request review. Do not rerun the full suite locally for each iteration;
+  require it in CI for the latest pull request changes.
 - Prefer in-process tests so coverage tools can measure changed code.
 - Keep helpers used by only one test method inside that method. Promote them to
   class or module scope only when genuinely reused.
